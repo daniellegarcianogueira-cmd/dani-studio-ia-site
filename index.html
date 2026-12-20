@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YJR15HGF86"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YJR15HGF86');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="pay.kiwify.com.br"]');
+    if (a) gtag('event', 'clique_checkout', { link_url: a.href });
+  });
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comunidade Dani Studio IA: 3 cursos em 1, pagamento único e acesso vitalício</title>
