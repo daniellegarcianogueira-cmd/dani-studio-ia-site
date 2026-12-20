@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YJR15HGF86"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YJR15HGF86');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="pay.kiwify.com.br"]');
+    if (a) gtag('event', 'clique_checkout', { link_url: a.href });
+  });
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Comunidad Dani Studio IA | Avatar, Muñequita + Mascota y Música con IA</title>
