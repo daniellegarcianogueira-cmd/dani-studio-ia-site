@@ -168,7 +168,7 @@ footer .sig{font-family:"Playfair Display",serif;font-size:24px;color:#fff;margi
 
 
 /* Marca d'água da logo e identidade da área de membros */
-body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:none;background-image:url("artes/logo-dani-studio-ia.png");background-repeat:repeat;background-position:center top;background-size:min(380px,78vw) auto;opacity:.13;filter:saturate(1.2)}
+body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:none;background-image:url("artes/logo-dani-studio-ia.webp");background-repeat:repeat;background-position:center top;background-size:min(380px,78vw) auto;opacity:.13;filter:saturate(1.2)}
 .wrap{position:relative;z-index:2}
 .video-player{width:100%;display:block;border-radius:22px;background:#16051f}
 .video-shell.vertical{max-width:430px}
@@ -268,14 +268,14 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
 <body>
 
 <header class="hero" id="topo">
-  <img class="hero-bg-poster" src="artes/ensaio-celular-logo-dani-studio-ia.jpg" alt="" aria-hidden="true">
-  <video class="hero-bg-video" id="heroBgVideo" autoplay muted loop playsinline preload="auto" poster="artes/ensaio-celular-logo-dani-studio-ia.jpg" aria-hidden="true" disablepictureinpicture>
+  <img decoding="async" fetchpriority="high" class="hero-bg-poster" src="artes/ensaio-celular-logo-dani-studio-ia.webp" alt="" aria-hidden="true">
+  <video class="hero-bg-video" id="heroBgVideo" autoplay muted loop playsinline preload="metadata" poster="artes/ensaio-celular-logo-dani-studio-ia.webp" aria-hidden="true" disablepictureinpicture>
     <source src="artes/videos/fundo-dani-loop.mp4" type="video/mp4">
   </video>
   <div class="wrap hero-grid">
     <div>
       <div class="robo-hello">
-        <img src="artes/robozinho-balao-fala.png" alt="Robozinho do Portal das Assistentes sorrindo, com balão de fala pink e laranja no canto">
+        <img decoding="async" src="artes/robozinho-balao-fala.webp" alt="Robozinho do Portal das Assistentes sorrindo, com balão de fala pink e laranja no canto">
         <p class="robo-bubble">Ei <b>mulher de fé</b> vem ver tudo o que tem pra você 💗</p>
       </div>
       <span class="kicker">Comunidade Dani Studio IA</span>
@@ -299,9 +299,9 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
     <p class="lead">Um vídeo curtinho explicando a vantagem: 3 cursos em 1, ferramentas, bônus e tudo que tu adquire por um valor único.</p>
     <div class="video-shell vertical reveal">
       <div class="video-stage">
-        <img class="video-cover" src="artes/videos/capa-video-explicando.jpg" alt="Capa do vídeo explicando a Comunidade Dani Studio IA">
+        <img class="video-cover" loading="lazy" decoding="async" src="artes/videos/capa-video-explicando.webp" alt="Capa do vídeo explicando a Comunidade Dani Studio IA">
         <button class="video-big-play" type="button" aria-label="Assistir ao vídeo explicando a Comunidade"><span class="play-circle">▶</span><span class="play-label">Assistir vídeo</span></button>
-        <video class="video-player" controls playsinline preload="none" poster="artes/videos/capa-video-explicando.jpg" data-src="artes/videos/video-explicando-comunidade.mp4" aria-label="Vídeo explicando a Comunidade Dani Studio IA, com a vantagem e tudo que entra por valor único"></video>
+        <video class="video-player" controls playsinline preload="none" poster="artes/videos/capa-video-explicando.webp" data-src="artes/videos/video-explicando-comunidade.mp4" aria-label="Vídeo explicando a Comunidade Dani Studio IA, com a vantagem e tudo que entra por valor único"></video>
       </div>
       <a class="video-open-link" href="artes/videos/video-explicando-comunidade.mp4" target="_blank" rel="noopener">Se o vídeo não abrir aqui, toca para abrir direto</a>
     </div>
@@ -371,7 +371,7 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       </ul>
     </div>
     <div class="photo cover-photo">
-      <img src="artes/capas-area-membros/capa-mapa-renda.jpg" alt="Capa do módulo Mapa de Renda com IA, primeiro módulo da área de membros" loading="lazy">
+      <img decoding="async" src="artes/capas-area-membros/capa-mapa-renda.webp" alt="Capa do módulo Mapa de Renda com IA, primeiro módulo da área de membros" loading="lazy">
     </div>
   </div>
 </section>
@@ -383,16 +383,16 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       <h2>A mesma casa, <span class="pink">do primeiro clique ao último módulo</span></h2>
       <p class="lead">A área de membros ganhou artes novas no mesmo jogo de cores da página: pink neon, laranja, roxo e verde, com títulos grandes pra tu achar cada módulo rapidinho no celular.</p>
     </div>
-    <div class="members-banner reveal"><img src="artes/capas-area-membros/banner-area-membros.jpg" alt="Banner da área de membros da Comunidade Dani Studio IA, com a Dani sorrindo e boas vindas mulher de fé" loading="lazy"></div>
+    <div class="members-banner reveal"><img decoding="async" src="artes/capas-area-membros/banner-area-membros.webp" alt="Banner da área de membros da Comunidade Dani Studio IA, com a Dani sorrindo e boas vindas mulher de fé" loading="lazy"></div>
     <div class="covers">
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-mapa-renda.jpg" alt="Capa do módulo Mapa de Renda com IA" loading="lazy"><figcaption>Mapa de Renda com IA<span>Logo no início, teu direcionamento</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-gemea-digital.jpg" alt="Capa do módulo Gêmea Digital, roxo, pink neon e verde" loading="lazy"><figcaption>Gêmea Digital<span>Tua presença nos vídeos e fotos</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-musicas-profissionais.jpg" alt="Capa do módulo Músicas Profissionais com IA, pink neon e laranja" loading="lazy"><figcaption>Músicas Profissionais com IA<span>Crie e publique suas canções</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-ferramentas-sem-prompts.jpg" alt="Capa do módulo Ferramentas Sem Prompts, pink e laranja com a Fefé" loading="lazy"><figcaption>Ferramentas Sem Prompts<span>Lumi, Motion Control e outras</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-portal-assistentes.jpg" alt="Capa do Portal das Assistentes, pink e laranja" loading="lazy"><figcaption>Portal das Assistentes<span>Todas as assistentes em um só lugar</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-videos-ia.jpg" alt="Capa do módulo Vídeos com IA, pink neon e laranja" loading="lazy"><figcaption>Vídeos com IA<span>Crie vídeos que param a rolagem</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-personagens-3d.jpg" alt="Capa do módulo Personagens 3D, azul, laranja e pink com a Fefé" loading="lazy"><figcaption>Personagens 3D<span>Bonequinha Fé e Fefé</span></figcaption></figure>
-      <figure class="cover reveal"><img src="artes/capas-area-membros/capa-bonus.jpg" alt="Capa dos bônus da Comunidade, pink neon" loading="lazy"><figcaption>Seus Bônus Aqui<span>Já inclusos no teu acesso</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-mapa-renda.webp" alt="Capa do módulo Mapa de Renda com IA" loading="lazy"><figcaption>Mapa de Renda com IA<span>Logo no início, teu direcionamento</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-gemea-digital.webp" alt="Capa do módulo Gêmea Digital, roxo, pink neon e verde" loading="lazy"><figcaption>Gêmea Digital<span>Tua presença nos vídeos e fotos</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-musicas-profissionais.webp" alt="Capa do módulo Músicas Profissionais com IA, pink neon e laranja" loading="lazy"><figcaption>Músicas Profissionais com IA<span>Crie e publique suas canções</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-ferramentas-sem-prompts.webp" alt="Capa do módulo Ferramentas Sem Prompts, pink e laranja com a Fefé" loading="lazy"><figcaption>Ferramentas Sem Prompts<span>Lumi, Motion Control e outras</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-portal-assistentes.webp" alt="Capa do Portal das Assistentes, pink e laranja" loading="lazy"><figcaption>Portal das Assistentes<span>Todas as assistentes em um só lugar</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-videos-ia.webp" alt="Capa do módulo Vídeos com IA, pink neon e laranja" loading="lazy"><figcaption>Vídeos com IA<span>Crie vídeos que param a rolagem</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-personagens-3d.webp" alt="Capa do módulo Personagens 3D, azul, laranja e pink com a Fefé" loading="lazy"><figcaption>Personagens 3D<span>Bonequinha Fé e Fefé</span></figcaption></figure>
+      <figure class="cover reveal"><img decoding="async" src="artes/capas-area-membros/capa-bonus.webp" alt="Capa dos bônus da Comunidade, pink neon" loading="lazy"><figcaption>Seus Bônus Aqui<span>Já inclusos no teu acesso</span></figcaption></figure>
     </div>
     <p class="center" style="margin-top:34px"><a class="cta checkout" href="https://pay.kiwify.com.br/C5n7NLd?src=pagina-dani-studio-ia">Quero entrar nessa casa</a></p>
   </div>
@@ -412,7 +412,7 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       </ul>
     </div>
     <div class="photo lumi-photo">
-      <img src="artes/lumi-photo-studio-ia.jpg" alt="Lumi Photo Studio IA sem prompt: Dani de óculos pretos ao lado de exemplos de ensaios romântico, urbano, profissional, casual e relax criados a partir de uma única foto" loading="lazy">
+      <img decoding="async" src="artes/lumi-photo-studio-ia.webp" alt="Lumi Photo Studio IA sem prompt: Dani de óculos pretos ao lado de exemplos de ensaios romântico, urbano, profissional, casual e relax criados a partir de uma única foto" loading="lazy">
     </div>
   </div>
 </section>
@@ -425,7 +425,7 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       <p class="lead">O Portal das Assistentes 2.0 chegou como nova opção, com busca e favoritas pra tu achar rapidinho a assistente certa. E o outro portal continua disponível, do jeitinho que tu já conhece.</p>
     </div>
     <figure class="photo portal-photo reveal" style="margin-top:36px;max-width:390px">
-      <img src="artes/portal-assistentes-2-0.jpg" alt="Chegou o Portal das Assistentes 2.0: robozinho do portal sorrindo na tela do celular, com selo novo, em fundo ameixa e pink" loading="lazy">
+      <img decoding="async" src="artes/portal-assistentes-2-0.webp" alt="Chegou o Portal das Assistentes 2.0: robozinho do portal sorrindo na tela do celular, com selo novo, em fundo ameixa e pink" loading="lazy">
     </figure>
     <div class="compare">
       <div class="vs win">
@@ -463,7 +463,7 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       </ul>
     </div>
     <div class="photo">
-      <img src="artes/ensaio-chiclete-pink-laranja.jpg" alt="Dani em ensaio criativo pink neon e laranja fazendo bola de chiclete, com pingente fé e neon Dani Studio IA" loading="lazy">
+      <img decoding="async" src="artes/ensaio-chiclete-pink-laranja.webp" alt="Dani em ensaio criativo pink neon e laranja fazendo bola de chiclete, com pingente fé e neon Dani Studio IA" loading="lazy">
     </div>
   </div>
 </section>
@@ -477,12 +477,12 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       <p class="lead">É esse jogo de cores e essa energia que a assistente Artes Criativas e Ensaio coloca nas tuas artes: pink neon, laranja, roxo e verde limão, com a tua marca em tudo.</p>
     </div>
     <div class="gallery">
-      <figure class="shot reveal"><img src="artes/ensaio-chiclete-pink-laranja.jpg" alt="Dani fazendo bola de chiclete em cenário pink e laranja com neon Dani Studio IA" loading="lazy"><figcaption>Arte que chama atenção<span>Pink neon e laranja, sem passar despercebida</span></figcaption></figure>
-      <figure class="shot reveal"><img src="artes/ensaio-confetes-verde-pink.jpg" alt="Dani soprando confetes verdes e pink com balões coloridos ao fundo" loading="lazy"><figcaption>Celebração que contagia<span>Confetes, cor e alegria na tua marca</span></figcaption></figure>
-      <figure class="shot reveal"><img src="artes/ensaio-lupa-roxo-verde.jpg" alt="Dani segurando lupa em cenário roxo e verde limão com neon Dani Studio IA" loading="lazy"><figcaption>Olhar de quem ensina<span>Roxo e verde limão nos detalhes</span></figcaption></figure>
-      <figure class="shot reveal"><img src="artes/ensaio-megafone-pink-laranja.jpg" alt="Dani com megafone pink anunciando em cenário pink neon e laranja" loading="lazy"><figcaption>Anúncio com presença<span>Megafone na mão e mensagem clara</span></figcaption></figure>
-      <figure class="shot reveal"><img src="artes/ensaio-oculos-coracao.jpg" alt="Dani com óculos de coração fazendo coração com as mãos em cenário pink neon" loading="lazy"><figcaption>Fé e carinho<span>Óculos de coração e pingente fé</span></figcaption></figure>
-      <figure class="shot reveal"><img src="artes/ensaio-dancando-chapeu-colorido.jpg" alt="Dani dançando com chapéu e jaqueta coloridos em cenário roxo com estrelas pink" loading="lazy"><figcaption>Energia pra vender<span>Cor, movimento e personalidade</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-chiclete-pink-laranja.webp" alt="Dani fazendo bola de chiclete em cenário pink e laranja com neon Dani Studio IA" loading="lazy"><figcaption>Arte que chama atenção<span>Pink neon e laranja, sem passar despercebida</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-confetes-verde-pink.webp" alt="Dani soprando confetes verdes e pink com balões coloridos ao fundo" loading="lazy"><figcaption>Celebração que contagia<span>Confetes, cor e alegria na tua marca</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-lupa-roxo-verde.webp" alt="Dani segurando lupa em cenário roxo e verde limão com neon Dani Studio IA" loading="lazy"><figcaption>Olhar de quem ensina<span>Roxo e verde limão nos detalhes</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-megafone-pink-laranja.webp" alt="Dani com megafone pink anunciando em cenário pink neon e laranja" loading="lazy"><figcaption>Anúncio com presença<span>Megafone na mão e mensagem clara</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-oculos-coracao.webp" alt="Dani com óculos de coração fazendo coração com as mãos em cenário pink neon" loading="lazy"><figcaption>Fé e carinho<span>Óculos de coração e pingente fé</span></figcaption></figure>
+      <figure class="shot reveal"><img decoding="async" src="artes/ensaio-dancando-chapeu-colorido.webp" alt="Dani dançando com chapéu e jaqueta coloridos em cenário roxo com estrelas pink" loading="lazy"><figcaption>Energia pra vender<span>Cor, movimento e personalidade</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -496,21 +496,21 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
     </div>
     <div class="universes">
       <article class="uni">
-        <img src="artes/capas-area-membros/capa-gemea-digital.jpg" alt="Gêmea Digital realista criada com IA, de óculos pretos, pronta para vídeos" loading="lazy">
+        <img decoding="async" src="artes/capas-area-membros/capa-gemea-digital.webp" alt="Gêmea Digital realista criada com IA, de óculos pretos, pronta para vídeos" loading="lazy">
         <div class="body">
           <h3>Gêmea Digital</h3>
           <p>Cria a tua gêmea digital pra aparecer nos vídeos e nas fotos sem precisar gravar todo dia, com ensaio fotográfico e vídeos vendendo enquanto tu descansa.</p>
         </div>
       </article>
       <article class="uni">
-        <img src="artes/capas-area-membros/capa-personagens-3d.jpg" alt="Bonequinha 3D e sua mascotinha, personagens fofas criadas com IA" loading="lazy">
+        <img decoding="async" src="artes/capas-area-membros/capa-personagens-3d.webp" alt="Bonequinha 3D e sua mascotinha, personagens fofas criadas com IA" loading="lazy">
         <div class="body">
           <h3>Bonequinha 3D</h3>
           <p>Personagens 3D fofos e cheios de fé pra contar histórias, emocionar e crescer teu perfil com conteúdo que o povo compartilha.</p>
         </div>
       </article>
       <article class="uni">
-        <img src="artes/capas-area-membros/capa-musicas-profissionais.jpg" alt="Universo das músicas com IA da Dani Studio IA, em tons de ameixa e pink" loading="lazy">
+        <img decoding="async" src="artes/capas-area-membros/capa-musicas-profissionais.webp" alt="Universo das músicas com IA da Dani Studio IA, em tons de ameixa e pink" loading="lazy">
         <div class="body">
           <h3>Músicas com IA</h3>
           <p>Cria músicas profissionais com IA, com letra que conta história e refrão que gruda, e transforma em clipe pra postar e vender.</p>
@@ -581,12 +581,12 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
       <p class="lead">Prints reais das alunas, do jeitinho que elas escreveram, sem mudar nenhuma palavra.</p>
     </div>
     <div class="testis">
-      <figure class="testi"><img src="artes/depoimentos/depoimento-thamiris-rosa.jpg" alt="Print real do depoimento de Thamiris Rosa contando que pediu reembolso duas vezes e na terceira chance ficou na Comunidade" loading="lazy"><figcaption><b>Thamiris Rosa</b><span>Pediu reembolso 2 vezes. Na terceira, ficou</span></figcaption></figure>
-      <figure class="testi"><img src="artes/depoimentos/depoimento-rosana-nunes.jpg" alt="Print real do depoimento de Rosana Nunes comparando a Comunidade com os 30 cursos que fez em 7 anos" loading="lazy"><figcaption><b>Rosana Nunes</b><span>30 cursos em 7 anos, e esse é o melhor</span></figcaption></figure>
-      <figure class="testi"><img src="artes/depoimentos/depoimento-kaka-dantas.jpg" alt="Print real do depoimento de Kaka Dantas sobre encontrar o propósito e criar infoprodutos com a Dani" loading="lazy"><figcaption><b>Kaka Dantas</b><span>3 anos travada, propósito encontrado</span></figcaption></figure>
-      <figure class="testi"><img src="artes/depoimentos/depoimento-marcia-figueiredo.jpg" alt="Print real do depoimento de Márcia Figueiredo sobre o primeiro devocional criado com a assistente Valora" loading="lazy"><figcaption><b>Márcia Figueiredo</b><span>Primeiro devocional com a assistente Valora</span></figcaption></figure>
-      <figure class="testi"><img src="artes/depoimentos/depoimento-sinara-santos.jpg" alt="Print real do depoimento de Sinara De Sousa Santos sobre criar o primeiro produto digital, um ebook de devocionais" loading="lazy"><figcaption><b>Sinara De Sousa Santos</b><span>Primeiro produto digital criado aqui</span></figcaption></figure>
-      <figure class="testi"><img src="artes/depoimentos/depoimento-anna-design.jpg" alt="Print real do depoimento de Anna Design sobre aprender a criar artes que encantam os clientes dela" loading="lazy"><figcaption><b>Anna Design</b><span>Artes que encantam os clientes dela</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-thamiris-rosa.webp" alt="Print real do depoimento de Thamiris Rosa contando que pediu reembolso duas vezes e na terceira chance ficou na Comunidade" loading="lazy"><figcaption><b>Thamiris Rosa</b><span>Pediu reembolso 2 vezes. Na terceira, ficou</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-rosana-nunes.webp" alt="Print real do depoimento de Rosana Nunes comparando a Comunidade com os 30 cursos que fez em 7 anos" loading="lazy"><figcaption><b>Rosana Nunes</b><span>30 cursos em 7 anos, e esse é o melhor</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-kaka-dantas.webp" alt="Print real do depoimento de Kaka Dantas sobre encontrar o propósito e criar infoprodutos com a Dani" loading="lazy"><figcaption><b>Kaka Dantas</b><span>3 anos travada, propósito encontrado</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-marcia-figueiredo.webp" alt="Print real do depoimento de Márcia Figueiredo sobre o primeiro devocional criado com a assistente Valora" loading="lazy"><figcaption><b>Márcia Figueiredo</b><span>Primeiro devocional com a assistente Valora</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-sinara-santos.webp" alt="Print real do depoimento de Sinara De Sousa Santos sobre criar o primeiro produto digital, um ebook de devocionais" loading="lazy"><figcaption><b>Sinara De Sousa Santos</b><span>Primeiro produto digital criado aqui</span></figcaption></figure>
+      <figure class="testi"><img decoding="async" src="artes/depoimentos/depoimento-anna-design.webp" alt="Print real do depoimento de Anna Design sobre aprender a criar artes que encantam os clientes dela" loading="lazy"><figcaption><b>Anna Design</b><span>Artes que encantam os clientes dela</span></figcaption></figure>
     </div>
     <p class="testi-note">Depoimentos reais de alunas da Comunidade, compartilhados por elas. Cada jornada é única, e os resultados dependem da aplicação de cada aluna.</p>
     <p class="center" style="margin-top:30px"><a class="cta checkout" href="https://pay.kiwify.com.br/C5n7NLd?src=pagina-dani-studio-ia">Quero criar com a Comunidade</a></p>
@@ -600,9 +600,9 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
     <p class="lead">Um clipe criado com a Bonequinha Fé e a Fefé, do jeitinho que tu aprende dentro da Comunidade: música com história, personagem e vídeo pronto pra postar.</p>
     <div class="video-shell reveal">
       <div class="video-stage">
-        <img class="video-cover" src="artes/videos/capa-exemplo-videoclipe.jpg" alt="Capa do exemplo de videoclipe com a Bonequinha Fé e a Fefé">
+        <img class="video-cover" loading="lazy" decoding="async" src="artes/videos/capa-exemplo-videoclipe.webp" alt="Capa do exemplo de videoclipe com a Bonequinha Fé e a Fefé">
         <button class="video-big-play" type="button" aria-label="Assistir ao exemplo de música e videoclipe"><span class="play-circle">▶</span><span class="play-label">Assistir vídeo</span></button>
-        <video class="video-player" controls playsinline preload="none" poster="artes/videos/capa-exemplo-videoclipe.jpg" data-src="artes/videos/exemplo-musica-videoclipe.mp4" aria-label="Exemplo de videoclipe com IA com a Bonequinha Fé e a Fefé"></video>
+        <video class="video-player" controls playsinline preload="none" poster="artes/videos/capa-exemplo-videoclipe.webp" data-src="artes/videos/exemplo-musica-videoclipe.mp4" aria-label="Exemplo de videoclipe com IA com a Bonequinha Fé e a Fefé"></video>
       </div>
       <a class="video-open-link" href="artes/videos/exemplo-musica-videoclipe.mp4" target="_blank" rel="noopener">Se o vídeo não abrir aqui, toca para abrir direto</a>
       <p class="video-note">Isso é só um exemplo. Dentro da Comunidade tu aprende o passo a passo completo.</p>
@@ -711,7 +711,7 @@ body::before{content:"";position:fixed;inset:-12% -6%;z-index:1;pointer-events:n
   <div class="wrap">
     <h2>Teu próximo passo começa <span class="pink">agora, mulher de fé</span></h2>
     <p class="lead" style="margin-bottom:30px">3 cursos em 1, ferramentas sem prompts, assistentes prontas, bônus e o Mapa de Renda te esperando. R$ 167, uma vez só, acesso vitalício.</p>
-    <div class="photo final-photo reveal"><img src="artes/ensaio-dancando-chapeu-colorido.jpg" alt="Dani dançando com chapéu colorido em cenário roxo com neon Dani Studio IA" loading="lazy"></div>
+    <div class="photo final-photo reveal"><img decoding="async" src="artes/ensaio-dancando-chapeu-colorido.webp" alt="Dani dançando com chapéu colorido em cenário roxo com neon Dani Studio IA" loading="lazy"></div>
     <p style="margin-top:30px"></p>
     <a class="cta checkout" href="https://pay.kiwify.com.br/C5n7NLd?src=pagina-dani-studio-ia">Quero entrar na Comunidade</a>
     <span class="cta-note">Sem mensalidade. Pagou uma vez, é teu pra sempre.</span>
